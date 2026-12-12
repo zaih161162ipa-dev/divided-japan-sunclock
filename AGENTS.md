@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep fictional Japan zone rules and astronomy in browser-safe pure modules; one shared calculation path keeps clocks, profiles, summaries, and exports consistent.
+- Dynamically import the Leaflet map after mount; browser-only map libraries must not execute during SSR.
+- Use SunCalc for solar events and Astronomy Engine for seasonal instants; never substitute fixed calendar dates for astronomical events.

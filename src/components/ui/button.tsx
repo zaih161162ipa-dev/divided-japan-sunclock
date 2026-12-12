@@ -9,6 +9,10 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
+        east: "border border-east/30 bg-east/10 text-east hover:bg-east/20",
+        west: "border border-west/30 bg-west/10 text-west hover:bg-west/20",
+        selected: "border border-primary bg-primary/15 text-primary hover:bg-primary/20",
+        tool: "border border-border bg-secondary text-foreground hover:bg-accent",
         default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:
