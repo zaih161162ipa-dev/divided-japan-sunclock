@@ -700,6 +700,9 @@
   font-size: 12px;
 }
 .map-label {
+  position: absolute;
+  z-index: 800;
+  pointer-events: none;
   background: var(--secondary);
   border: 1px solid var(--border);
   color: var(--east);
@@ -713,6 +716,14 @@
 }
 .map-label.west {
   color: var(--west);
+}
+.map-east-label {
+  top: 18px;
+  right: 12px;
+}
+.map-west-label {
+  bottom: 32px;
+  left: 12px;
 }
 .leaflet-container {
   font-family: var(--font-sans);
@@ -764,6 +775,7 @@
 }
 .astronomy-layout {
   display: grid;
+  align-items: start;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
   gap: 23px;
 }
